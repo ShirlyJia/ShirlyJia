@@ -1,25 +1,27 @@
 [![Shirly Jia, AI Technical Product Manager](./shirly-jia.jpg)](https://shirlyjia.github.io/)
 
-**[Portfolio](https://shirlyjia.github.io/)** · [One-page PDF](https://shirlyjia.github.io/assets/Shirly-Jia-Portfolio.pdf?v=20261217) · [Tabular AI paper library](https://shirlyjia.github.io/paper-library/) · [中文主页](https://shirlyjia.github.io/?lang=zh)
+**[Portfolio](https://shirlyjia.github.io/)** · [Case studies in PDF](https://shirlyjia.github.io/assets/Shirly-Jia-Portfolio.pdf?v=20261217b) · [Tabular AI paper library](https://shirlyjia.github.io/paper-library/) · [中文主页](https://shirlyjia.github.io/?lang=zh)
 
-I work on **tabular foundation models at LimiX**. I led product definition for the first SDK and API. My work starts with the decisions developers need to make and ends with tests that tell us whether a feature is ready to ship.
+I work on **tabular foundation models at LimiX**. I led product definition for the first SDK and API, working with model researchers, applied scientists and engineers. I also run experiments to understand which parts of a system earn their place in a release.
 
 ### Three decisions from my work
 
-**[What should count as a correct cached prediction?](https://shirlyjia.github.io/#limix)**
+**[Should an imputer be allowed to change a measured value?](https://shirlyjia.github.io/limix.html)**
 
-Reuse should match a fresh prediction. Compression needs a quality comparison. Merging two caches can fail even when their column names match. I wrote separate acceptance criteria for all three.
+A column-wise repair and a joint reconstruction can both return a complete table. Only the repair promises to preserve every observed value. I traced that distinction from our first design review to the acceptance tests and compatibility matrix.
 
-**[Which part of the system fixed 36 answers?](https://shirlyjia.github.io/#evaluation)**
+**[Which part of the system fixed 36 answers?](https://shirlyjia.github.io/evaluation.html)**
 
-In a JevBench development replay, the system went from 189 to 225 correct answers out of 231. Comparing the top choice before and after the tabular model traced the entire gain to the new ranking.
+In a JevBench development replay, correct answers rose from 189 to 225 out of 231. The downstream model kept the top choice on all 93 reranked questions. [Check the anonymized outcomes](https://shirlyjia.github.io/assets/replay.csv).
 
-**[Would I ship a model that fixed 11 mistakes and made 9 new ones?](https://shirlyjia.github.io/#regression)**
+**[What survives a handoff from research to engineering?](https://shirlyjia.github.io/workbench.html)**
 
-In a dialogue classification experiment, adding more examples improved the overall score but cut correct neutral predictions from 10 to 4 out of 20. I would keep the original setup as the baseline.
+I built a shared workbench for research reviews. When I designed a separate experiment archive, I had to answer a related question. If the training data stays the same but someone replaces the test set, which record should a future team find?
 
-### Research in practice
+### From my notebook
 
-I built a [research workbench](https://shirlyjia.github.io/#workbench) for model and applied research teams. Our reviews track what an experiment ruled out, when to reopen it and what engineering needs to reproduce it.
+- [A cache saves computation. How would I test whether the history is useful?](https://shirlyjia.github.io/#memory)
+- [Eleven fixes, nine new errors. Which class paid for the improvement?](https://shirlyjia.github.io/#regression)
+- [At a fixed review capacity, would a better AUC change the model I choose?](https://shirlyjia.github.io/#library)
 
-I also maintain a [searchable library of 560+ papers](https://shirlyjia.github.io/paper-library/) across six research areas. My [weekday briefing criteria](https://github.com/ShirlyJia/paper-library/blob/main/research/BRIEFING_PROMPT.md) explain how I compare a paper with its closest predecessor and decide what deserves a closer look.
+I maintain a [library of 560+ papers across six research areas](https://shirlyjia.github.io/paper-library/). My [weekday briefing criteria](https://github.com/ShirlyJia/paper-library/blob/main/research/BRIEFING_PROMPT.md) explain which comparisons I bring back to the team.
