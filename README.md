@@ -1,6 +1,6 @@
 [![Shirly Jia, AI Technical Product Manager](./shirly-jia.jpg)](https://shirlyjia.github.io/)
 
-**[Portfolio](https://shirlyjia.github.io/)** · [Case studies in PDF](https://shirlyjia.github.io/assets/Shirly-Jia-Portfolio.pdf?v=20261217b) · [Tabular AI paper library](https://shirlyjia.github.io/paper-library/) · [中文主页](https://shirlyjia.github.io/?lang=zh)
+**[Portfolio](https://shirlyjia.github.io/)** · [Case studies in PDF](https://shirlyjia.github.io/assets/Shirly-Jia-Portfolio.pdf?v=20261217c) · [Tabular AI paper library](https://shirlyjia.github.io/paper-library/) · [中文主页](https://shirlyjia.github.io/?lang=zh)
 
 I work on **tabular foundation models at LimiX**. I led product definition for the first SDK and API, working with model researchers, applied scientists and engineers. I also run experiments to understand which parts of a system earn their place in a release.
 
@@ -25,3 +25,9 @@ I built a shared workbench for research reviews. When I designed a separate expe
 - [At a fixed review capacity, would a better AUC change the model I choose?](https://shirlyjia.github.io/#library)
 
 I maintain a [library of 560+ papers across six research areas](https://shirlyjia.github.io/paper-library/). My [weekday briefing criteria](https://github.com/ShirlyJia/paper-library/blob/main/research/BRIEFING_PROMPT.md) explain which comparisons I bring back to the team.
+
+### Get in touch
+
+[LinkedIn](https://www.linkedin.com/in/jiashirlyzhuo/) · [jia005@e.ntu.edu.sg](mailto:jia005@e.ntu.edu.sg) · [shirlyjia826@gmail.com](mailto:shirlyjia826@gmail.com)
+
+Phone +65 81065694 · WeChat `Skeletons____` · [中文联系方式](https://shirlyjia.github.io/?lang=zh#contact)
