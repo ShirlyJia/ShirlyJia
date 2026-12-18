@@ -1,30 +1,24 @@
 [![Shirly Jia, AI Technical Product Manager](./shirly-jia.jpg)](https://shirlyjia.github.io/)
 
-**[Portfolio](https://shirlyjia.github.io/)** · [Case studies in PDF](https://shirlyjia.github.io/assets/Shirly-Jia-Portfolio.pdf?v=20261217c) · [Tabular AI paper library](https://shirlyjia.github.io/paper-library/) · [中文主页](https://shirlyjia.github.io/?lang=zh)
+[Portfolio](https://shirlyjia.github.io/) · [Case studies in PDF](https://shirlyjia.github.io/assets/Shirly-Jia-Portfolio.pdf?v=20261218a) · [Paper library](https://shirlyjia.github.io/paper-library/) · [中文主页](https://shirlyjia.github.io/?lang=zh)
 
-I work on **tabular foundation models at LimiX**. I led product definition for the first SDK and API, working with model researchers, applied scientists and engineers. I also run experiments to understand which parts of a system earn their place in a release.
+I work on **tabular AI at LimiX**. I led product design for our first SDK and API, working with foundation model researchers, applied scientists and engineers.
 
-### Three decisions from my work
+My favorite part of the launch came six months later. The algorithms had changed, existing projects were still running, and new teams could start from the same examples.
 
-**[Should an imputer be allowed to change a measured value?](https://shirlyjia.github.io/limix.html)**
+### What that took
 
-A column-wise repair and a joint reconstruction can both return a complete table. Only the repair promises to preserve every observed value. I traced that distinction from our first design review to the acceptance tests and compatibility matrix.
+[**Deciding what developers should be able to count on.**](https://shirlyjia.github.io/limix.html) A model could fill a gap in a temperature log and revise the readings on either side. Whether that was a bug depended on the operation the developer chose. I wrote separate acceptance tests for the two cases.
 
-**[Which part of the system fixed 36 answers?](https://shirlyjia.github.io/evaluation.html)**
+[**Getting research and engineering into the same conversation.**](https://shirlyjia.github.io/workbench.html) I started a review every two weeks and built a workbench to keep each question and its evidence together. In about four months, I helped the teams complete more than ten improvements.
 
-In a JevBench development replay, correct answers rose from 189 to 225 out of 231. The downstream model kept the top choice on all 93 reranked questions. [Check the anonymized outcomes](https://shirlyjia.github.io/assets/replay.csv).
+[**Testing my own assumptions.**](https://shirlyjia.github.io/evaluation.html) A JevBench replay went from 189 to 225 correct answers. I removed the last model call and got exactly the same choices on all 93 reranked questions. You can [check the 231 outcomes](https://shirlyjia.github.io/assets/replay.csv).
 
-**[What survives a handoff from research to engineering?](https://shirlyjia.github.io/workbench.html)**
+### What I’m reading
 
-I built a shared workbench for research reviews. When I designed a separate experiment archive, I had to answer a related question. If the training data stays the same but someone replaces the test set, which record should a future team find?
+I maintain a [library of 560+ papers](https://shirlyjia.github.io/paper-library/) and write a weekday research brief. One [comparison I picked](https://shirlyjia.github.io/#library) turns on how many cases a team can afford to review. My [field notes](https://shirlyjia.github.io/#lens) include experiments that changed my mind and questions I still want to test.
 
-### From my notebook
-
-- [A cache saves computation. How would I test whether the history is useful?](https://shirlyjia.github.io/#memory)
-- [Eleven fixes, nine new errors. Which class paid for the improvement?](https://shirlyjia.github.io/#regression)
-- [At a fixed review capacity, would a better AUC change the model I choose?](https://shirlyjia.github.io/#library)
-
-I maintain a [library of 560+ papers across six research areas](https://shirlyjia.github.io/paper-library/). My [weekday briefing criteria](https://github.com/ShirlyJia/paper-library/blob/main/research/BRIEFING_PROMPT.md) explain which comparisons I bring back to the team.
+Away from work I ski, trade futures, take photographs, and read about Daoist thought and traditional Chinese medicine.
 
 ### Get in touch
 
